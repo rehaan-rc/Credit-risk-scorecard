@@ -1,1 +1,9 @@
-
+pandas
+numpy
+scikit-learn
+optbinning
+statsmodels
+scipy
+matplotlib
+seaborn
+streamlit
