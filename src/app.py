@@ -49,11 +49,11 @@ if st.button("Calculate Credit Score", type="primary"):
     pd_prob = float(scorecard.predict_proba(input_df)[0, 1])
 
     # Update these cutoffs to match your Grade A–D min_score values from validation.py
-    if score >= 660:
+    if score >= 582:
         grade, decision, color = "A", "APPROVE", "green"
-    elif score >= 610:
+    elif score >= 566.6:
         grade, decision, color = "B", "APPROVE", "green"
-    elif score >= 560:
+    elif score >= 554.6:
         grade, decision, color = "C", "MANUAL REVIEW", "orange"
     else:
         grade, decision, color = "D", "REJECT", "red"
