@@ -23,7 +23,7 @@ age = st.sidebar.number_input("Age (years)", min_value=18, max_value=100, value=
 dpd_30_59 = st.sidebar.number_input("Times 30–59 Days Past Due", min_value=0, max_value=20, value=0)
 debt_ratio = st.sidebar.slider("Debt Ratio (Monthly Debt / Income)", 0.0, 3.0, 0.35, 0.05)
 income_missing = st.sidebar.checkbox("Monthly Income Not Reported (Missing)")
-monthly_income = np.nan if income_missing else st.sidebar.number_input("Monthly Income ($)", min_value=0, max_value=100000, value=5500, step=250)
+monthly_income = np.nan if income_missing else st.sidebar.number_input("Monthly Income ($)", min_value=0, max_value=500000, value=5500, step=250)
 open_credit = st.sidebar.number_input("Open Credit Lines & Loans", min_value=0, max_value=50, value=7)
 dpd_90 = st.sidebar.number_input("Times 90+ Days Late", min_value=0, max_value=20, value=0)
 real_estate = st.sidebar.number_input("Real Estate Loans / Lines", min_value=0, max_value=20, value=1)
